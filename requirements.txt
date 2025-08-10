@@ -1,0 +1,8 @@
+# Project Dependencies
+python-dotenv
+openai
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+sendgrid

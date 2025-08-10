@@ -1,0 +1,16 @@
+Subject: Quick idea to improve {{ business_name }}'s website
+
+Hi {{ contact_name or '' }}{{ ' — ' if contact_name else '' }}{{ business_name }},
+
+I was looking at {{ business_name }}'s website ({{ url }}) and noticed {{ observation }}.
+
+I build modern, secure websites and help businesses like yours get more local leads via clearer messaging and faster load times. A few quick wins I can help with:
+- Fix/optimize: {{ quick_wins }}
+- Improve trust & conversions: add clear CTA and updated testimonials
+- Security hardening: basic TLS & CMS updates, backup routine
+
+If you'd like, I can do a free 10-minute review and send 3 specific suggestions for improvements.
+
+Best,
+{{ sender_name }}
+{{ sender_email }}
